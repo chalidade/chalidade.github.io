@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# The tools site (https://chalidade.github.io/tools/) lists every tool page here.
-Sitemap: https://chalidade.github.io/tools/sitemap.xml
+# For AI assistants: a short summary is at /llms.txt and the full profile in Markdown at /profile.md
+Sitemap: https://chalidade.github.io/sitemap.xml

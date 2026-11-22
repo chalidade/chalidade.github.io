@@ -1,0 +1,28 @@
+# Chalid Ade Rahman
+
+> Senior Frontend Engineer (React, Next.js, TypeScript) with 8+ years shipping production web apps for global teams in EdTech, logistics and fintech. Based in East Java, Indonesia (GMT+7), working remotely; deep-work hours overlap European afternoons and US Pacific mornings. Open to remote roles and projects. Email: chalidade@gmail.com
+
+## Summary
+
+- Current role: IT Project Manager (hands-on technical lead) at The KPI Institute (Melbourne, remote), Nov 2025–present; Software Developer there Sep 2020–Nov 2025.
+- Sole frontend engineer on Lerero v2, a white-label LMS and Stripe course marketplace (Next.js 14/15, React 19, TypeScript), taken to production after the team was downsized.
+- 2,500+ merged pull requests since 2021 and 2,675 contributions in the past 12 months (private work repositories).
+- Builds products end to end with Claude Code as a daily pair: sets the architecture, constraints and review.
+- Strongest skills: React, Next.js (App Router), TypeScript, Tailwind CSS, Redux/Zustand, Node.js, PHP/Laravel, PostgreSQL, Playwright, Vitest, Jest, GitHub Actions.
+
+## Selected work
+
+- [Saling Jaga](https://saling-jaga.com): offline emergency communication app. Calls, walkie-talkie, chat, offline map, roll call and SOS between phones over Wi-Fi Direct and Bluetooth, no SIM or internet; every link encrypted (ECDH P-256, AES-256-GCM); ~760 KB APK, no dependencies; 4,000+ APK downloads in its first week, 590K+ views on Threads; in closed testing on Google Play. Solo.
+- [Lerero v2](https://lms-v2.lerero.com): white-label LMS (~25 activity types, 5 user roles, EN/ID) and [course marketplace](https://marketplace-v2.lerero.com). Day job, sole frontend engineer.
+- [jobfair.co.id](https://jobfair.co.id): virtual job fair you walk through as a character; live since 30 Oct 2026. Append-only coin ledger with idempotency keys, verified payment webhooks (Xendit, Midtrans, BorderPay), realtime movement sent as intent (−99% messages in simulation). 187 merged PRs, 195 test files. Solo.
+- [toowl](https://toowl.my.id): 110+ free browser-only tools (PDF, Office, image, video, audio, music, QR, developer, emergencies); files never leave the device; tools published on npm under @chalidade. [Source](https://github.com/chalidade/tools). Solo.
+- [Kita Berkembang](https://kitaberkembang.com): store builder for Indonesian small businesses on WordPress Multisite; 104 PHPUnit + 32 Playwright tests in CI.
+- Pelindo II non-container port operations system (PT EDI Indonesia, 2019–2021): React + Lumen; reusable global API cut development time 80% and cost 60%.
+
+## Details
+
+- [Full profile in Markdown](https://chalidade.github.io/profile.md): experience, projects, skills, education and contact in one file.
+- [Portfolio (HTML)](https://chalidade.github.io/)
+- [Devlog](https://chalidade.github.io/log/): dated engineering notes from real work.
+- [GitHub](https://github.com/chalidade)
+- [LinkedIn](https://www.linkedin.com/in/chalidaderahman/)
