@@ -17,13 +17,13 @@
 
 window.BUILDS = [
   {
-    name: "Saling Jaga",
+    name: "Covatom",
     description:
-      "Calls, walkie-talkie, chat, an offline map, roll call and SOS between phones with no internet or signal, over Wi-Fi Direct and Bluetooth; iPhones and laptops join through the browser of an Android host. Every link is encrypted (ECDH P-256, AES-256-GCM), the APK is ~760 KB with no third-party libraries, and it is in closed testing on Google Play. 4,000+ APK downloads in its first week; six Threads posts about it passed 590,000 views.",
-    url: "https://saling-jaga.com/",
-    tags: ["Android", "Java", "Wi-Fi Direct", "Bluetooth", "Encryption"],
+      "Formerly Saling Jaga. Chat, calls and SOS between phones with no signal, internet or SIM: Wi-Fi Direct nearby, Bluetooth hops for SOS, LoRa for kilometres, and private messages to far contacts over Nostr when a network is up. Every link and group message is end-to-end encrypted. Android in closed testing on Google Play; 4,000+ APK downloads in its first week and 1.7M Threads views in November 2026.",
+    url: "https://covatom.com/",
+    tags: ["Android", "Java", "Wi-Fi Direct", "Bluetooth", "Nostr", "Encryption"],
     status: "live",
-    icon: "S",
+    icon: "C",
   },
   {
     name: "jobfair.co.id",
@@ -55,7 +55,7 @@ window.BUILDS = [
   {
     name: "toowl",
     description:
-      "toowl, my everyday toolbox, free for everyone: 110+ tools for PDF, Office, image, video, audio, music, QR, developer work, everyday sums and emergencies. Everything runs in the browser, so files never leave the device; it installs as an app, speaks Indonesian and English, and tools are also published on npm under @chalidade.",
+      "toowl, my everyday toolbox, free for everyone: 150+ tools for PDF, Office, image, video, audio, music, QR, developer work, everyday sums and emergencies, with new tools added daily. Everything runs in the browser, so files never leave the device. It is on the App Store, as a plugin on WordPress.org, and as npm packages under @chalidade.",
     repo: "https://github.com/chalidade/tools",
     url: "https://toowl.my.id/",
     tags: ["React", "TypeScript", "WebAssembly", "WebCodecs", "npm"],

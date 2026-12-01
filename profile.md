@@ -68,17 +68,19 @@ Delivered 10+ web applications across logistics, energy, education and safety fo
 
 ## Selected work
 
-### Saling Jaga — offline emergency communication app (solo)
+### Covatom (formerly Saling Jaga) — offline-first communication app (founder, solo build)
 
-https://saling-jaga.com
+https://covatom.com
 
-An Android app for when the network is gone: after an earthquake, on a trail, or in a crowd that jams the towers. Phones connect directly over Wi-Fi Direct and Bluetooth for calls, walkie-talkie, chat, photos, an offline map, roll call and SOS, with no SIM, internet or server; iPhones and laptops join a group through the browser of an Android host.
+Chat, calls and SOS that keep working when the signal is gone: after an earthquake, on a trail, or in a crowd that jams the towers. Phones connect directly to the phones around them, with no SIM, internet or server.
 
-- Every link encrypted on its own: ECDH P-256, HKDF, AES-256-GCM.
-- Custom binary protocol over TCP, no third-party libraries, ~760 KB APK.
-- 4,000+ APK downloads in its first week; six Threads posts passed 590,000 views and 4,800 shares.
-- In closed testing on Google Play.
-- Stack: Android, Java, Wi-Fi Direct, Bluetooth, GitHub Actions. Built with Claude Code; he set the protocol and security design and tested every build on real phones.
+- Wi-Fi Direct for calls, walkie-talkie, chat, photos, an offline map, roll call and SOS within a group (50–100 m); Bluetooth hops for SOS and short messages; LoRa radios for kilometres.
+- When a network is up, private messages reach far contacts over Nostr, found by username.
+- Every link encrypted on its own (ECDH P-256, HKDF, AES-256-GCM); group messages end-to-end encrypted and signed by their sender; the identity key is kept in the phone's secure hardware.
+- Custom binary protocol over TCP, no third-party libraries, ~700 KB APK (v0.63, Nov 2026).
+- Traction: 4,000+ APK downloads in its first week; 1.7M Threads views, 722K viewers and +2,700 followers in November 2026.
+- Android in closed testing on Google Play; iPhones and laptops join a group through the browser.
+- Stack: Android (Java), iOS (Swift), Wi-Fi Direct, Bluetooth, LoRa (Meshtastic), Nostr, GitHub Actions. Built with Claude Code; he sets the protocol and security design and tests every build on real phones.
 
 ### Lerero v2 — white-label LMS & course marketplace (The KPI Institute)
 
@@ -105,7 +107,7 @@ A job fair visitors walk through as a character: company stands, live seminars, 
 
 https://toowl.my.id · source: https://github.com/chalidade/tools
 
-110+ tools for PDF, Office, image, video, audio, music and QR files, developer work, everyday calculators and emergencies. Everything runs in the browser, so files never leave the device. Installable as an app, Indonesian and English; tools are published on npm under @chalidade as web components with a headless API. A security audit fixed script injection through crafted .docx files, blocked remote images in Office files and stripped hidden GPS from embedded JPEG previews.
+150+ tools for PDF, Office, image, video, audio, music and QR files, developer work, everyday calculators and emergencies, with new tools added daily. Everything runs in the browser, so files never leave the device. Indonesian and English; on the App Store (Capacitor), as a free plugin on WordPress.org (https://wordpress.org/plugins/toowl/), and as npm packages under @chalidade (web components with a headless API). A security audit fixed script injection through crafted .docx files, blocked remote images in Office files and stripped hidden GPS from embedded JPEG previews.
 
 - Stack: React, TypeScript, Vite, WebAssembly (pdf.js, qpdf), WebCodecs, WebGPU.
 

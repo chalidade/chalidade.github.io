@@ -12,10 +12,10 @@
 
 ## Selected work
 
-- [Saling Jaga](https://saling-jaga.com): offline emergency communication app. Calls, walkie-talkie, chat, offline map, roll call and SOS between phones over Wi-Fi Direct and Bluetooth, no SIM or internet; every link encrypted (ECDH P-256, AES-256-GCM); ~760 KB APK, no dependencies; 4,000+ APK downloads in its first week, 590K+ views on Threads; in closed testing on Google Play. Solo.
+- [Covatom](https://covatom.com) (formerly Saling Jaga): offline-first communication app he founded and builds solo. Calls, walkie-talkie, chat, offline map, roll call and SOS between phones over Wi-Fi Direct, Bluetooth hops and LoRa, with no SIM or internet; private messages to far contacts over Nostr by username; every link and group message end-to-end encrypted, identity key in secure hardware; ~700 KB APK, no dependencies. 4,000+ APK downloads in its first week; 1.7M Threads views in November 2026. Android in closed testing on Google Play.
 - [Lerero v2](https://lms-v2.lerero.com): white-label LMS (~25 activity types, 5 user roles, EN/ID) and [course marketplace](https://marketplace-v2.lerero.com). Day job, sole frontend engineer.
 - [jobfair.co.id](https://jobfair.co.id): virtual job fair you walk through as a character; live since 30 Oct 2026. Append-only coin ledger with idempotency keys, verified payment webhooks (Xendit, Midtrans, BorderPay), realtime movement sent as intent (−99% messages in simulation). 187 merged PRs, 195 test files. Solo.
-- [toowl](https://toowl.my.id): 110+ free browser-only tools (PDF, Office, image, video, audio, music, QR, developer, emergencies); files never leave the device; tools published on npm under @chalidade. [Source](https://github.com/chalidade/tools). Solo.
+- [toowl](https://toowl.my.id): 150+ free browser-only tools (PDF, Office, image, video, audio, music, QR, developer, emergencies), new tools daily; files never leave the device. On the App Store, as a [WordPress.org plugin](https://wordpress.org/plugins/toowl/), and as npm packages under @chalidade. [Source](https://github.com/chalidade/tools). Solo.
 - [Kita Berkembang](https://kitaberkembang.com): store builder for Indonesian small businesses on WordPress Multisite; 104 PHPUnit + 32 Playwright tests in CI.
 - Pelindo II non-container port operations system (PT EDI Indonesia, 2019–2021): React + Lumen; reusable global API cut development time 80% and cost 60%.
 
