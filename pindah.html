@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Memindahkan simpanan</title>
+<style>body { font: 18px/1.5 system-ui, sans-serif; margin: 32px; }</style>
+<p id="pesan">Memindahkan simpanan ke alamat baru…</p>
+<script>
+// Game Disuruh Sabar pindah dari chalidade.github.io/simulator-game. Alamat ini masih bisa membaca simpanan lamanya,
+// lalu menyerahkannya ke jendela yang membukanya, dan hanya kalau jendela itu alamat game yang baru.
+const TUJUAN = ['https://disuruhsabar.covatom.com', 'https://disuruhsabar.com'], isi = {};
+try { for (const k of Object.keys(localStorage)) if (/^(gang-sempit-[\w-]+|koper-season-1)$/.test(k)) isi[k] = localStorage.getItem(k); } catch { /* penyimpanan diblokir */ }
+if (window.opener) for (const t of TUJUAN) window.opener.postMessage({ jenis: 'simpanan-gang-sempit', isi }, t);
+else document.getElementById('pesan').textContent = 'Buka gamenya, lalu tekan "Ambil simpananmu" di layar awal.';
+</script>
+</html>
